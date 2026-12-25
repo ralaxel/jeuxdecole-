@@ -1,7 +1,7 @@
 {
   "versionCode": 2,
   "versionName": "1.1",
-  "apkUrl": "https://projects.ranto.mg/public_html/jeudecole/jeux-decoles.apk",
+  "apkUrl": "https://projects.ranto.mg/jeudecole/jeux-decoles.apk",
   "sha256": "a1b2c3d4e5f6...64_caracteres_hex...",
   "notes": "Ajout des niveaux IA et du mode spectateur."
 }
