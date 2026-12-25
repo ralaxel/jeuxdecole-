@@ -2,6 +2,6 @@
   "versionCode": 2,
   "versionName": "1.1",
   "apkUrl": "https://projects.ranto.mg/jeudecole/jeux-decoles.apk",
-  "sha256": "e341a65aa2607486d3d9e8d0f3ca84cfe3e3f3255079cea45bff788b2c7b0f54",
+  "sha256": "0aa836bc0c4b21a5b5649951de4d063be13689e5407e3d1467d748c82686f638",
   "notes": "Ajout des niveaux IA et du mode spectateur."
 }
