@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4",
+  "versionCode": 7,
+  "versionName": "1.5",
   "apkUrl": "https://projects.ranto.mg/jeudecole/jeux-decoles.apk",
-  "sha256": "6da5e150645b1673aaf29f8766fb0b0cb1a41d832d12c0d6ffe5617248a0e40e",
-  "notes": "Enlever les menu Wifi et Solo moches"
+  "sha256": "1bd32f4d6ad5cc52942acf3f70043238a0aa5d3b73d3d7ae2251cce345bf3a77",
+  "notes": "Ajout Zoom sur Jeux de points"
 }
