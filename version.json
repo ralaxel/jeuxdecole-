@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8",
+  "versionCode": 11,
+  "versionName": "1.9",
   "apkUrl": "https://projects.ranto.mg/jeudecole/jeux-decoles.apk",
-  "sha256": "3cde5a5565270b73e3b47b120b52ccfa8348c63033c4de2527a5c86956c62945",
-  "notes": "points"
+  "sha256": "89bae5558e6fd2b341d07b40264ab270b18392ded2447b98a43016d2d071675a",
+  "notes": "Couleurs"
 }
