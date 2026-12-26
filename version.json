@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
+  "versionCode": 10,
+  "versionName": "1.8",
   "apkUrl": "https://projects.ranto.mg/jeudecole/jeux-decoles.apk",
-  "sha256": "f4ed8988ddec1ebd890aafb23479cc8d5d3eb40bde7e40949b8486b0aa70f24a",
-  "notes": "Correction jeux de point, mais pas au point"
+  "sha256": "3cde5a5565270b73e3b47b120b52ccfa8348c63033c4de2527a5c86956c62945",
+  "notes": "points"
 }
