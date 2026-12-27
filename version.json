@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9",
+  "versionCode": 12,
+  "versionName": "2.0",
   "apkUrl": "https://projects.ranto.mg/jeudecole/jeux-decoles.apk",
-  "sha256": "89bae5558e6fd2b341d07b40264ab270b18392ded2447b98a43016d2d071675a",
-  "notes": "Couleurs"
+  "sha256": "e8d3d99d3adb379777c0b5f0b541aad06acaea486723bbec4c0a35dc1aeb6c55",
+  "notes": "Ajout du nouveau jeu Nombres O Mot"
 }
